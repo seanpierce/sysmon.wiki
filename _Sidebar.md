@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Usage](Usage)
+- [Python API](Python-API)
 - [Command-Line Arguments](CLI)
 - [Operating Environments](Environments)
 
